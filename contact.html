@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Spice Garden</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================
+     NAVBAR
+===================================== -->
+
+<nav class="navbar">
+
+    <a href="index.html" class="logo">
+        <img src="images/spicegarden.jpeg"
+             alt="Spice Garden Logo">
+    </a>
+
+
+    <nav class="nav-links" id="navLinks">
+
+        <a href="index.html">HOME</a>
+
+        <a href="about.html">ABOUT</a>
+
+        <a href="menu.html">MENU</a>
+
+        <a href="services.html">SERVICES</a>
+
+        <a href="faq.html">FAQ</a>
+
+        <a href="contact.html">
+            CONTACT
+        </a>
+
+    </nav>
+
+
+    <button class="menu-toggle"
+            id="menuToggle">
+
+        <i class="fa-solid fa-bars"></i>
+
+    </button>
+
+</nav>
+
+
+
+<!-- =====================================
+     CONTACT TITLE
+===================================== -->
+
+<section class="contact-title">
+
+    <p class="contact-small-title">
+        GET IN TOUCH
+    </p>
+
+    <h1>
+        CONTACT <span>US</span>
+    </h1>
+
+    <p>
+        We'd love to hear from you. Visit us or get in touch with our team.
+    </p>
+
+</section>
+
+
+
+<!-- =====================================
+     CONTACT CONTENT
+===================================== -->
+
+<section class="contact-section">
+
+    <div class="contact-wrapper">
+
+
+        <!-- CONTACT INFORMATION -->
+
+        <div class="contact-info-box">
+
+            <h2>
+                We'd Love To <span>Hear From You</span>
+            </h2>
+
+            <p class="contact-description">
+                Whether you have a question, want to make a reservation,
+                or simply want to say hello, feel free to reach out to us.
+            </p>
+
+
+            <div class="contact-detail">
+
+                <div class="contact-icon">
+                    📍
+                </div>
+
+                <div>
+                    <h3>Our Location</h3>
+
+                    <p>
+                        Madurai, Tamil Nadu
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="contact-detail">
+
+                <div class="contact-icon">
+                    📞
+                </div>
+
+                <div>
+                    <h3>Phone</h3>
+
+                    <p>
+                        +91 98765 43210
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="contact-detail">
+
+                <div class="contact-icon">
+                    ✉
+                </div>
+
+                <div>
+                    <h3>Email</h3>
+
+                    <p>
+                        spicegarden@gmail.com
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="contact-detail">
+
+                <div class="contact-icon">
+                    🕐
+                </div>
+
+                <div>
+                    <h3>Opening Hours</h3>
+
+                    <p>
+                        Monday - Sunday<br>
+                        11:00 AM - 10:30 PM
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- MAP BUTTON -->
+
+            <button
+                type="button"
+                class="map-button"
+                onclick="showMap()">
+
+                📍 VIEW LOCATION ON MAP
+
+            </button>
+
+        </div>
+
+
+
+        <!-- CONTACT FORM -->
+
+        <div class="contact-form-box">
+
+            <h2>
+                Send Us A <span>Message</span>
+            </h2>
+
+
+            <form id="contactForm">
+
+                <div class="form-group">
+
+                    <label for="name">
+                        Your Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your name"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="phone">
+                        Phone Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Enter your phone number">
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">
+                        Your Message
+                    </label>
+
+                    <textarea
+                        id="message"
+                        rows="5"
+                        placeholder="Write your message..."
+                        required></textarea>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="send-button">
+
+                    SEND MESSAGE
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     MAP
+     HIDDEN UNTIL BUTTON IS CLICKED
+===================================== -->
+
+<section id="mapSection"
+         class="map-section">
+
+    <div class="map-title">
+
+        <p>FIND US</p>
+
+        <h2>
+            Our <span>Location</span>
+        </h2>
+
+    </div>
+
+
+    <div class="map-container">
+
+        <iframe
+            src="https://www.google.com/maps?q=Madurai,Tamil%20Nadu&output=embed"
+            width="100%"
+            height="400"
+            style="border:0;"
+            loading="lazy"
+            allowfullscreen>
+        </iframe>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     FOOTER
+===================================== -->
+
+<footer class="restaurant-footer">
+
+    <div class="footer-container">
+
+
+        <!-- SPICE GARDEN -->
+
+        <div class="footer-box">
+
+            <h3>SPICE GARDEN</h3>
+
+            <p>
+                Fresh spices, delicious memories.
+            </p>
+
+        </div>
+
+
+        <!-- QUICK LINKS -->
+
+        <div class="footer-box">
+
+            <h3>QUICK LINKS</h3>
+
+            <p>
+                <a href="index.html">Home</a>
+            </p>
+
+            <p>
+                <a href="about.html">About</a>
+            </p>
+
+            <p>
+                <a href="menu.html">Menu</a>
+            </p>
+
+            <p>
+                <a href="services.html">Services</a>
+            </p>
+
+            <p>
+                <a href="faq.html">FAQ</a>
+            </p>
+
+            <p>
+                <a href="contact.html">Contact</a>
+            </p>
+
+        </div>
+
+
+        <!-- CONTACT US -->
+
+        <div class="footer-box">
+
+            <h3>CONTACT US</h3>
+
+            <p>
+                📍 Madurai, Tamil Nadu
+            </p>
+
+            <p>
+                📞 +91 98765 43210
+            </p>
+
+            <p>
+                ✉ spicegarden@gmail.com
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Spice Garden. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+<!-- =====================================
+     JAVASCRIPT
+===================================== -->
+
+<script src="js/script.js"></script>
+
+
+<script>
+
+/* =====================================
+   SHOW MAP ONLY WHEN CLICKED
+===================================== */
+
+function showMap() {
+
+    const mapSection =
+        document.getElementById("mapSection");
+
+    mapSection.classList.add("show-map");
+
+    mapSection.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+
+}
+
+
+/* =====================================
+   CONTACT FORM
+===================================== */
+
+const contactForm =
+    document.getElementById("contactForm");
+
+if (contactForm) {
+
+    contactForm.addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        alert(
+            "Thank you for contacting Spice Garden! We will get back to you soon."
+        );
+
+        contactForm.reset();
+
+    });
+
+}
+
+</script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Menu | Spice Garden</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- =========================
+     NAVBAR
+========================= -->
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        <img src="images/spicegarden.jpeg" alt="Spice Garden Logo">
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="menu.html" class="active">MENU</a>
+        <a href="services.html">SERVICES</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">CONTACT</a>
+
+    </nav>
+
+    <button class="menu-toggle"
+            id="menuToggle">
+
+        <i class="fa-solid fa-bars"></i>
+
+    </button>
+
+</header>
+
+
+<!-- =========================
+     MENU
+========================= -->
+
+<main class="menu-page">
+
+    <!-- MENU TITLE -->
+
+    <section class="menu-title">
+
+        <h1>OUR <span>MENU</span></h1>
+
+        <p>
+            Delicious food made with love at Spice Garden
+        </p>
+
+    </section>
+
+
+    <!-- =========================
+         CATEGORY BUTTONS
+    ========================= -->
+
+    <div class="category-wrapper">
+
+        <button class="category-btn active" data-category="veg">
+            🥗 Veg
+        </button>
+
+        <button class="category-btn" data-category="nonveg">
+            🍗 Non-Veg
+        </button>
+
+        <button class="category-btn" data-category="desserts">
+            🍰 Desserts
+        </button>
+
+    </div>
+
+
+    <!-- =========================
+         VEG - 12 DISHES
+    ========================= -->
+
+    <section class="food-section active-section" id="veg">
+
+        <h2>🥗 <span>Vegetarian</span></h2>
+
+        <div class="food-grid">
+
+            <div class="food-card">
+                <img src="images/paneermasala.jpeg" alt="Paneer Butter Masala">
+                <div class="food-info">
+                    <h3>Paneer Butter Masala</h3>
+                    <p>₹180</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/vegbriyani.jpeg" alt="Vegetable Biryani">
+                <div class="food-info">
+                    <h3>Vegetable Biryani</h3>
+                    <p>₹160</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/gobi65.jpeg" alt="Gobi 65">
+                <div class="food-info">
+                    <h3>Gobi 65</h3>
+                    <p>₹120</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/vegnoodles.jpeg" alt="Veg Noodles">
+                <div class="food-info">
+                    <h3>Veg Noodles</h3>
+                    <p>₹140</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/mushroommasala.jpeg" alt="Mushroom Masala">
+                <div class="food-info">
+                    <h3>Mushroom Masala</h3>
+                    <p>₹170</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/vegrice.jpeg" alt="Veg Fried Rice">
+                <div class="food-info">
+                    <h3>Veg Fried Rice</h3>
+                    <p>₹140</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/naan.jpeg" alt="Butter Naan">
+                <div class="food-info">
+                    <h3>Butter Naan</h3>
+                    <p>₹60</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/parotta1.jpeg" alt="Parotta">
+                <div class="food-info">
+                    <h3>Parotta</h3>
+                    <p>₹40</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/dosa.jpeg" alt="Dosa">
+                <div class="food-info">
+                    <h3>Dosa</h3>
+                    <p>₹150</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/meals.jpeg" alt="Meals">
+                <div class="food-info">
+                    <h3>Meals</h3>
+                    <p>₹180</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/pasta.jpeg" alt="Pasta">
+                <div class="food-info">
+                    <h3>Pasta</h3>
+                    <p>₹140</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/chillipaneer.jpeg" alt="Chilli Paneer">
+                <div class="food-info">
+                    <h3>Chilli Paneer</h3>
+                    <p>₹220</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         NON VEG - 12 DISHES
+    ========================= -->
+
+    <section class="food-section" id="nonveg">
+
+        <h2>🍗 <span>Non-Vegetarian</span></h2>
+
+        <div class="food-grid">
+
+            <div class="food-card">
+                <img src="images/briyani.jpeg" alt="Chicken Biryani">
+                <div class="food-info">
+                    <h3>Chicken Biryani</h3>
+                    <p>₹220</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/chicken tikka masala.jpeg" alt="Chicken Tikka Masala">
+                <div class="food-info">
+                    <h3>Chicken Tikka Masala</h3>
+                    <p>₹240</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/fishfry.jpeg" alt="Fish Fry">
+                <div class="food-info">
+                    <h3>Fish Fry</h3>
+                    <p>₹200</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/muttonbriyani.jpeg" alt="Mutton Biryani">
+                <div class="food-info">
+                    <h3>Mutton Biryani</h3>
+                    <p>₹280</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/65.jpeg" alt="Chicken 65">
+                <div class="food-info">
+                    <h3>Chicken 65</h3>
+                    <p>₹190</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/chickenrice.jpeg" alt="Chicken Fried Rice">
+                <div class="food-info">
+                    <h3>Chicken Fried Rice</h3>
+                    <p>₹190</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/chickennoodles.jpeg" alt="Chicken Noodles">
+                <div class="food-info">
+                    <h3>Chicken Noodles</h3>
+                    <p>₹230</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/prawn masala.jpeg" alt="Prawn Masala">
+                <div class="food-info">
+                    <h3>Prawn Masala</h3>
+                    <p>₹260</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/muttonchukka.jpeg" alt="Mutton Chukka">
+                <div class="food-info">
+                    <h3>Mutton Chukka</h3>
+                    <p>₹270</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/chettinad.jpeg" alt="Chicken Chettinad">
+                <div class="food-info">
+                    <h3>Chicken Chettinad</h3>
+                    <p>₹240</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/fishcurry.jpeg" alt="Fish Curry">
+                <div class="food-info">
+                    <h3>Fish Curry</h3>
+                    <p>₹210</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/egg.jpeg" alt="Egg Biryani">
+                <div class="food-info">
+                    <h3>Egg Biryani</h3>
+                    <p>₹150</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         DESSERTS - 8 DISHES
+    ========================= -->
+
+    <section class="food-section" id="desserts">
+
+        <h2>🍰 <span>Desserts</span></h2>
+
+        <div class="food-grid">
+
+            <div class="food-card">
+                <img src="images/jamun.jpeg" alt="Gulab Jamun">
+                <div class="food-info">
+                    <h3>Gulab Jamun</h3>
+                    <p>₹80</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/brownie.jpeg" alt="Chocolate Brownie">
+                <div class="food-info">
+                    <h3>Chocolate Brownie</h3>
+                    <p>₹120</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/icecream.jpeg" alt="Ice Cream">
+                <div class="food-info">
+                    <h3>Ice Cream</h3>
+                    <p>₹90</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/rasmalai.jpeg" alt="Rasmalai">
+                <div class="food-info">
+                    <h3>Rasmalai</h3>
+                    <p>₹110</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/carrothalwa.jpeg" alt="Carrot Halwa">
+                <div class="food-info">
+                    <h3>Carrot Halwa</h3>
+                    <p>₹100</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/fruitsalad.jpeg" alt="Fruit Salad">
+                <div class="food-info">
+                    <h3>Fruit Salad</h3>
+                    <p>₹90</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/tiramisu.jpeg" alt="Tiramisu">
+                <div class="food-info">
+                    <h3>Tiramisu</h3>
+                    <p>₹100</p>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="images/payasam.jpeg" alt="Payasam">
+                <div class="food-info">
+                    <h3>Payasam</h3>
+                    <p>₹150</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h3>SPICE GARDEN</h3>
+            <p>Fresh spices, delicious memories.</p>
+        </div>
+
+        <div class="footer-column">
+            <h3>QUICK LINKS</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="menu.html">Menu</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>CONTACT US</h3>
+            <p>Chennai, Tamil Nadu</p>
+            <p>+91 98765 43210</p>
+            <p>spicegarden@gmail.com</p>
+        </div>
+
+        <div class="footer-column">
+            <h3>OPENING HOURS</h3>
+            <p>Monday - Friday</p>
+            <p>11:00 AM - 10:30 PM</p>
+            <p>Saturday - Sunday</p>
+            <p>11:00 AM - 11:00 PM</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Spice Garden. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const buttons = document.querySelectorAll(".category-btn");
+    const sections = document.querySelectorAll(".food-section");
+
+    buttons.forEach(function (button) {
+
+        button.addEventListener("click", function () {
+
+            const category = this.getAttribute("data-category");
+
+            /* Remove active from all buttons */
+            buttons.forEach(function (btn) {
+                btn.classList.remove("active");
+            });
+
+            /* Activate clicked button */
+            this.classList.add("active");
+
+            /* Hide all sections */
+            sections.forEach(function (section) {
+                section.classList.remove("active-section");
+            });
+
+            /* Show selected section */
+            const selected = document.getElementById(category);
+
+            if (selected) {
+                selected.classList.add("active-section");
+            }
+
+        });
+
+    });
+
+});
+</script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
